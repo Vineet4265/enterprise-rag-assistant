@@ -2,6 +2,7 @@
 import os
 import re
 from pathlib import Path
+import tempfile
 
 import chromadb
 from dotenv import load_dotenv
@@ -41,7 +42,15 @@ def get_embedder():
 def get_collection():
     global _collection
     if _collection is None:
-        client = chromadb.PersistentClient(path=DB_DIR)
+        client = None
+        for path in (DB_DIR, os.path.join(tempfile.gettempdir(), "chroma_db")):
+            try:
+                client = chromadb.PersistentClient(path=path)
+                break
+            except Exception:
+                client = None
+        if client is None:
+            client = chromadb.EphemeralClient()
         _collection = client.get_or_create_collection(
             name=COLLECTION_NAME, metadata={"hnsw:space": "cosine"}
         )
