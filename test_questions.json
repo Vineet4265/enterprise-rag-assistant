@@ -1,0 +1,62 @@
+[
+  {
+    "question": "How many days of paid leave do new employees get?",
+    "expected_source": "Acme_HR_Policy.pdf"
+  },
+  {
+    "question": "How many leave days can be carried over to the next year?",
+    "expected_source": "Acme_HR_Policy.pdf"
+  },
+  {
+    "question": "What is the notice period for confirmed employees?",
+    "expected_source": "Acme_HR_Policy.pdf"
+  },
+  {
+    "question": "How long is maternity leave?",
+    "expected_source": "Acme_HR_Policy.pdf"
+  },
+  {
+    "question": "Can employees work from home?",
+    "expected_source": "Acme_HR_Policy.pdf"
+  },
+  {
+    "question": "How long is the probation period?",
+    "expected_source": "Acme_HR_Policy.pdf"
+  },
+  {
+    "question": "How many sick leave days do employees get?",
+    "expected_source": "Acme_HR_Policy.pdf"
+  },
+  {
+    "question": "How many public holidays does the company observe?",
+    "expected_source": "Acme_HR_Policy.pdf"
+  },
+  {
+    "question": "What is the password policy?",
+    "expected_source": "Acme_IT_Security_SOP.pdf"
+  },
+  {
+    "question": "How often must passwords be changed?",
+    "expected_source": "Acme_IT_Security_SOP.pdf"
+  },
+  {
+    "question": "How soon should I report a security incident?",
+    "expected_source": "Acme_IT_Security_SOP.pdf"
+  },
+  {
+    "question": "Is multi-factor authentication required?",
+    "expected_source": "Acme_IT_Security_SOP.pdf"
+  },
+  {
+    "question": "What are the data classification levels?",
+    "expected_source": "Acme_IT_Security_SOP.pdf"
+  },
+  {
+    "question": "When is access removed for an employee who leaves?",
+    "expected_source": "Acme_IT_Security_SOP.pdf"
+  },
+  {
+    "question": "What happens if a company laptop is lost?",
+    "expected_source": "Acme_IT_Security_SOP.pdf"
+  }
+]
