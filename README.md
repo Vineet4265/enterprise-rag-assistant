@@ -2,6 +2,8 @@
 
 A chatbot that answers questions from private company documents (HR policies, IT SOPs, handbooks) and shows the exact source of every answer. If the answer is not in the documents, it says so instead of guessing.
 
+**Live demo:** https://vineet-enterprise-rag.streamlit.app/
+
 Built with Python, ChromaDB, Sentence-Transformers, an OpenAI-compatible LLM API (tested with Groq), and Streamlit.
 
 ## Demo
